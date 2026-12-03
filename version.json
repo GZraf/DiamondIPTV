@@ -1,5 +1,5 @@
 {
-  "version": "2.8.0",
+  "version": "2.8.1",
   "url": "https://github.com/GZraf/DiamondIPTV/releases/latest/download/DiamondIPTV.ipk",
-  "notes": "New features, improvements and bug fixes."
+  "notes": "Fixed persistent update notification and improved version detection."
 }
